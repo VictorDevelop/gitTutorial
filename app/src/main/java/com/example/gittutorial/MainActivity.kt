@@ -9,20 +9,7 @@ import androidx.core.view.WindowInsetsCompat
 class MainActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
 
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
-        print("Modificación fichero lalala")
 
         setContentView(R.layout.activity_main)
 
